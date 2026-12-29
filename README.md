@@ -1,4 +1,4 @@
-# Jarvis AI Assistant
+# Kafu AI Assistant
 
 A voice assistant built in Python. It listens for a wake word, carries out built-in commands (opening websites, playing songs, reading news) and sends everything else to Google's Gemini AI, then speaks the answer.
 
